@@ -1,0 +1,325 @@
+20:11:04  [main] 	Initializing Control Panel
+20:11:04  [main] 	Windows Version:  Home  64-bit
+20:11:04  [main] 	XAMPP Version: 8.2.12
+20:11:04  [main] 	Control Panel Version: 3.3.0  [ Compiled: Apr 6th 2021 ]
+20:11:04  [main] 	Running with Administrator rights - good!
+20:11:04  [main] 	XAMPP Installation Directory: "c:\xampp\"
+20:11:04  [main] 	Checking for prerequisites
+20:11:06  [main] 	All prerequisites found
+20:11:06  [main] 	Initializing Modules
+20:11:06  [mysql] 	Problem detected!
+20:11:06  [mysql] 	Port 3306 in use by "Unable to open process"!
+20:11:06  [mysql] 	MySQL WILL NOT start without the configured ports free!
+20:11:06  [mysql] 	You need to uninstall/disable/reconfigure the blocking application
+20:11:06  [mysql] 	or reconfigure MySQL and the Control Panel to listen on a different port
+20:11:06  [main] 	Starting Check-Timer
+20:11:06  [main] 	Control Panel Ready
+20:11:08  [mysql] 	Problem detected!
+20:11:08  [mysql] 	Port 3306 in use by "Unable to open process"!
+20:11:08  [mysql] 	MySQL WILL NOT start without the configured ports free!
+20:11:08  [mysql] 	You need to uninstall/disable/reconfigure the blocking application
+20:11:08  [mysql] 	or reconfigure MySQL and the Control Panel to listen on a different port
+20:11:08  [mysql] 	Attempting to start MySQL app...
+20:11:09  [Apache] 	Attempting to start Apache app...
+20:11:09  [Apache] 	Status change detected: running
+20:11:09  [mysql] 	Status change detected: running
+20:11:10  [mysql] 	Attempting to stop MySQL app...
+20:11:10  [mysql] 	Attempting to stop MySQL app...
+20:11:10  [mysql] 	There may be an error, return code: 41861200 - 
+20:11:11  [mysql] 	Status change detected: stopped
+20:11:15  [mysql] 	Problem detected!
+20:11:15  [mysql] 	Port 3306 in use by "Unable to open process"!
+20:11:15  [mysql] 	MySQL WILL NOT start without the configured ports free!
+20:11:15  [mysql] 	You need to uninstall/disable/reconfigure the blocking application
+20:11:15  [mysql] 	or reconfigure MySQL and the Control Panel to listen on a different port
+20:11:15  [mysql] 	Attempting to start MySQL app...
+20:11:15  [mysql] 	Status change detected: running
+20:11:16  [mysql] 	Attempting to stop MySQL app...
+20:11:16  [mysql] 	Status change detected: stopped
+20:11:18  [mysql] 	Problem detected!
+20:11:18  [mysql] 	Port 3306 in use by "Unable to open process"!
+20:11:18  [mysql] 	MySQL WILL NOT start without the configured ports free!
+20:11:18  [mysql] 	You need to uninstall/disable/reconfigure the blocking application
+20:11:18  [mysql] 	or reconfigure MySQL and the Control Panel to listen on a different port
+20:11:18  [mysql] 	Attempting to start MySQL app...
+20:11:18  [mysql] 	Status change detected: running
+20:11:20  [mysql] 	Status change detected: stopped
+20:11:20  [mysql] 	Error: MySQL shutdown unexpectedly.
+20:11:20  [mysql] 	This may be due to a blocked port, missing dependencies, 
+20:11:20  [mysql] 	improper privileges, a crash, or a shutdown by another method.
+20:11:20  [mysql] 	Press the Logs button to view error logs and check
+20:11:20  [mysql] 	the Windows Event Viewer for more clues
+20:11:20  [mysql] 	If you need more help, copy and post this
+20:11:20  [mysql] 	entire log window on the forums
+20:11:21  [mysql] 	Problem detected!
+20:11:21  [mysql] 	Port 3306 in use by "Unable to open process"!
+20:11:21  [mysql] 	MySQL WILL NOT start without the configured ports free!
+20:11:21  [mysql] 	You need to uninstall/disable/reconfigure the blocking application
+20:11:21  [mysql] 	or reconfigure MySQL and the Control Panel to listen on a different port
+20:11:21  [mysql] 	Attempting to start MySQL app...
+20:11:21  [mysql] 	Problem detected!
+20:11:21  [mysql] 	Port 3306 in use by "Unable to open process"!
+20:11:21  [mysql] 	MySQL WILL NOT start without the configured ports free!
+20:11:21  [mysql] 	You need to uninstall/disable/reconfigure the blocking application
+20:11:22  [mysql] 	or reconfigure MySQL and the Control Panel to listen on a different port
+20:11:22  [mysql] 	Attempting to start MySQL app...
+20:11:22  [mysql] 	Problem detected!
+20:11:22  [mysql] 	Port 3306 in use by "Unable to open process"!
+20:11:22  [mysql] 	MySQL WILL NOT start without the configured ports free!
+20:11:22  [mysql] 	You need to uninstall/disable/reconfigure the blocking application
+20:11:22  [mysql] 	or reconfigure MySQL and the Control Panel to listen on a different port
+20:11:22  [mysql] 	Attempting to start MySQL app...
+20:11:22  [mysql] 	Status change detected: running
+20:11:22  [mysql] 	Attempting to stop MySQL app...
+20:11:22  [mysql] 	Attempting to stop MySQL app...
+20:11:22  [mysql] 	There may be an error, return code: 41861200 - 
+20:11:22  [mysql] 	Attempting to stop MySQL app...
+20:11:22  [mysql] 	There may be an error, return code: 41861200 - 
+20:11:22  [mysql] 	Status change detected: stopped
+20:11:23  [mysql] 	Problem detected!
+20:11:23  [mysql] 	Port 3306 in use by "Unable to open process"!
+20:11:23  [mysql] 	MySQL WILL NOT start without the configured ports free!
+20:11:23  [mysql] 	You need to uninstall/disable/reconfigure the blocking application
+20:11:23  [mysql] 	or reconfigure MySQL and the Control Panel to listen on a different port
+20:11:23  [mysql] 	Attempting to start MySQL app...
+20:11:24  [mysql] 	Status change detected: running
+20:11:25  [mysql] 	Status change detected: stopped
+20:11:25  [mysql] 	Error: MySQL shutdown unexpectedly.
+20:11:25  [mysql] 	This may be due to a blocked port, missing dependencies, 
+20:11:25  [mysql] 	improper privileges, a crash, or a shutdown by another method.
+20:11:25  [mysql] 	Press the Logs button to view error logs and check
+20:11:25  [mysql] 	the Windows Event Viewer for more clues
+20:11:25  [mysql] 	If you need more help, copy and post this
+20:11:25  [mysql] 	entire log window on the forums
+20:11:27  [mysql] 	Problem detected!
+20:11:27  [mysql] 	Port 3306 in use by "Unable to open process"!
+20:11:27  [mysql] 	MySQL WILL NOT start without the configured ports free!
+20:11:27  [mysql] 	You need to uninstall/disable/reconfigure the blocking application
+20:11:27  [mysql] 	or reconfigure MySQL and the Control Panel to listen on a different port
+20:11:27  [mysql] 	Attempting to start MySQL app...
+20:11:27  [mysql] 	Problem detected!
+20:11:27  [mysql] 	Port 3306 in use by "Unable to open process"!
+20:11:27  [mysql] 	MySQL WILL NOT start without the configured ports free!
+20:11:27  [mysql] 	You need to uninstall/disable/reconfigure the blocking application
+20:11:27  [mysql] 	or reconfigure MySQL and the Control Panel to listen on a different port
+20:11:27  [mysql] 	Attempting to start MySQL app...
+20:11:27  [mysql] 	Status change detected: running
+20:11:27  [mysql] 	Attempting to stop MySQL app...
+20:11:27  [mysql] 	Attempting to stop MySQL app...
+20:11:27  [mysql] 	There may be an error, return code: 41861200 - 
+20:11:28  [mysql] 	Attempting to stop MySQL app...
+20:11:28  [mysql] 	There may be an error, return code: 41861200 - 
+20:11:28  [mysql] 	Attempting to stop MySQL app...
+20:11:28  [mysql] 	There may be an error, return code: 41861200 - 
+20:11:28  [mysql] 	Attempting to stop MySQL app...
+20:11:28  [mysql] 	There may be an error, return code: 41861200 - 
+20:11:28  [mysql] 	Attempting to stop MySQL app...
+20:11:28  [mysql] 	There may be an error, return code: 41861200 - 
+20:11:28  [mysql] 	Status change detected: stopped
+20:11:28  [mysql] 	Problem detected!
+20:11:28  [mysql] 	Port 3306 in use by "Unable to open process"!
+20:11:28  [mysql] 	MySQL WILL NOT start without the configured ports free!
+20:11:28  [mysql] 	You need to uninstall/disable/reconfigure the blocking application
+20:11:28  [mysql] 	or reconfigure MySQL and the Control Panel to listen on a different port
+20:11:28  [mysql] 	Attempting to start MySQL app...
+20:11:28  [mysql] 	Problem detected!
+20:11:28  [mysql] 	Port 3306 in use by "Unable to open process"!
+20:11:28  [mysql] 	MySQL WILL NOT start without the configured ports free!
+20:11:28  [mysql] 	You need to uninstall/disable/reconfigure the blocking application
+20:11:28  [mysql] 	or reconfigure MySQL and the Control Panel to listen on a different port
+20:11:28  [mysql] 	Attempting to start MySQL app...
+20:11:28  [mysql] 	Problem detected!
+20:11:28  [mysql] 	Port 3306 in use by "Unable to open process"!
+20:11:28  [mysql] 	MySQL WILL NOT start without the configured ports free!
+20:11:28  [mysql] 	You need to uninstall/disable/reconfigure the blocking application
+20:11:28  [mysql] 	or reconfigure MySQL and the Control Panel to listen on a different port
+20:11:28  [mysql] 	Attempting to start MySQL app...
+20:11:28  [mysql] 	Problem detected!
+20:11:28  [mysql] 	Port 3306 in use by "Unable to open process"!
+20:11:28  [mysql] 	MySQL WILL NOT start without the configured ports free!
+20:11:28  [mysql] 	You need to uninstall/disable/reconfigure the blocking application
+20:11:28  [mysql] 	or reconfigure MySQL and the Control Panel to listen on a different port
+20:11:28  [mysql] 	Attempting to start MySQL app...
+20:11:28  [mysql] 	Status change detected: running
+20:11:28  [mysql] 	Attempting to stop MySQL app...
+20:11:28  [mysql] 	Attempting to stop MySQL app...
+20:11:28  [mysql] 	Attempting to stop MySQL app...
+20:11:28  [mysql] 	There may be an error, return code: 41861200 - 
+20:11:28  [mysql] 	Attempting to stop MySQL app...
+20:11:28  [mysql] 	There may be an error, return code: 41861200 - 
+20:11:29  [mysql] 	Attempting to stop MySQL app...
+20:11:29  [mysql] 	There may be an error, return code: 41861200 - 
+20:11:29  [mysql] 	Attempting to stop MySQL app...
+20:11:29  [mysql] 	There may be an error, return code: 41861200 - 
+20:11:29  [mysql] 	Status change detected: stopped
+20:11:29  [mysql] 	Problem detected!
+20:11:29  [mysql] 	Port 3306 in use by "Unable to open process"!
+20:11:29  [mysql] 	MySQL WILL NOT start without the configured ports free!
+20:11:29  [mysql] 	You need to uninstall/disable/reconfigure the blocking application
+20:11:29  [mysql] 	or reconfigure MySQL and the Control Panel to listen on a different port
+20:11:29  [mysql] 	Attempting to start MySQL app...
+20:11:29  [mysql] 	Problem detected!
+20:11:29  [mysql] 	Port 3306 in use by "Unable to open process"!
+20:11:29  [mysql] 	MySQL WILL NOT start without the configured ports free!
+20:11:29  [mysql] 	You need to uninstall/disable/reconfigure the blocking application
+20:11:29  [mysql] 	or reconfigure MySQL and the Control Panel to listen on a different port
+20:11:29  [mysql] 	Attempting to start MySQL app...
+20:11:29  [mysql] 	Problem detected!
+20:11:29  [mysql] 	Port 3306 in use by "Unable to open process"!
+20:11:29  [mysql] 	MySQL WILL NOT start without the configured ports free!
+20:11:29  [mysql] 	You need to uninstall/disable/reconfigure the blocking application
+20:11:29  [mysql] 	or reconfigure MySQL and the Control Panel to listen on a different port
+20:11:29  [mysql] 	Attempting to start MySQL app...
+20:11:29  [mysql] 	Status change detected: running
+20:11:29  [mysql] 	Attempting to stop MySQL app...
+20:11:29  [mysql] 	Attempting to stop MySQL app...
+20:11:30  [mysql] 	Attempting to stop MySQL app...
+20:11:30  [mysql] 	There may be an error, return code: 41861200 - 
+20:11:30  [mysql] 	Attempting to stop MySQL app...
+20:11:30  [mysql] 	There may be an error, return code: 41861200 - 
+20:11:30  [mysql] 	Attempting to stop MySQL app...
+20:11:30  [mysql] 	There may be an error, return code: 41861200 - 
+20:11:30  [mysql] 	Attempting to stop MySQL app...
+20:11:30  [mysql] 	There may be an error, return code: 41861200 - 
+20:11:30  [mysql] 	Status change detected: stopped
+20:11:30  [mysql] 	Problem detected!
+20:11:30  [mysql] 	Port 3306 in use by "Unable to open process"!
+20:11:30  [mysql] 	MySQL WILL NOT start without the configured ports free!
+20:11:30  [mysql] 	You need to uninstall/disable/reconfigure the blocking application
+20:11:30  [mysql] 	or reconfigure MySQL and the Control Panel to listen on a different port
+20:11:30  [mysql] 	Attempting to start MySQL app...
+20:11:30  [mysql] 	Problem detected!
+20:11:30  [mysql] 	Port 3306 in use by "Unable to open process"!
+20:11:30  [mysql] 	MySQL WILL NOT start without the configured ports free!
+20:11:30  [mysql] 	You need to uninstall/disable/reconfigure the blocking application
+20:11:30  [mysql] 	or reconfigure MySQL and the Control Panel to listen on a different port
+20:11:30  [mysql] 	Attempting to start MySQL app...
+20:11:30  [mysql] 	Problem detected!
+20:11:30  [mysql] 	Port 3306 in use by "Unable to open process"!
+20:11:30  [mysql] 	MySQL WILL NOT start without the configured ports free!
+20:11:30  [mysql] 	You need to uninstall/disable/reconfigure the blocking application
+20:11:30  [mysql] 	or reconfigure MySQL and the Control Panel to listen on a different port
+20:11:30  [mysql] 	Attempting to start MySQL app...
+20:11:30  [mysql] 	Status change detected: running
+20:11:30  [mysql] 	Attempting to stop MySQL app...
+20:11:30  [mysql] 	Attempting to stop MySQL app...
+20:11:30  [mysql] 	Attempting to stop MySQL app...
+20:11:30  [mysql] 	There may be an error, return code: 41861200 - 
+20:11:30  [mysql] 	Attempting to stop MySQL app...
+20:11:31  [mysql] 	There may be an error, return code: 41861200 - 
+20:11:31  [mysql] 	Attempting to stop MySQL app...
+20:11:31  [mysql] 	There may be an error, return code: 41861200 - 
+20:11:31  [mysql] 	Attempting to stop MySQL app...
+20:11:31  [mysql] 	There may be an error, return code: 41861200 - 
+20:11:31  [mysql] 	Status change detected: stopped
+20:11:32  [mysql] 	Problem detected!
+20:11:32  [mysql] 	Port 3306 in use by "Unable to open process"!
+20:11:32  [mysql] 	MySQL WILL NOT start without the configured ports free!
+20:11:32  [mysql] 	You need to uninstall/disable/reconfigure the blocking application
+20:11:32  [mysql] 	or reconfigure MySQL and the Control Panel to listen on a different port
+20:11:32  [mysql] 	Attempting to start MySQL app...
+20:11:32  [mysql] 	Status change detected: running
+20:11:34  [mysql] 	Status change detected: stopped
+20:11:34  [mysql] 	Error: MySQL shutdown unexpectedly.
+20:11:34  [mysql] 	This may be due to a blocked port, missing dependencies, 
+20:11:34  [mysql] 	improper privileges, a crash, or a shutdown by another method.
+20:11:34  [mysql] 	Press the Logs button to view error logs and check
+20:11:34  [mysql] 	the Windows Event Viewer for more clues
+20:11:34  [mysql] 	If you need more help, copy and post this
+20:11:34  [mysql] 	entire log window on the forums
+20:11:35  [mysql] 	Problem detected!
+20:11:35  [mysql] 	Port 3306 in use by "Unable to open process"!
+20:11:35  [mysql] 	MySQL WILL NOT start without the configured ports free!
+20:11:35  [mysql] 	You need to uninstall/disable/reconfigure the blocking application
+20:11:35  [mysql] 	or reconfigure MySQL and the Control Panel to listen on a different port
+20:11:35  [mysql] 	Attempting to start MySQL app...
+20:11:35  [mysql] 	Problem detected!
+20:11:35  [mysql] 	Port 3306 in use by "Unable to open process"!
+20:11:35  [mysql] 	MySQL WILL NOT start without the configured ports free!
+20:11:35  [mysql] 	You need to uninstall/disable/reconfigure the blocking application
+20:11:35  [mysql] 	or reconfigure MySQL and the Control Panel to listen on a different port
+20:11:35  [mysql] 	Attempting to start MySQL app...
+20:11:35  [mysql] 	Status change detected: running
+20:11:35  [mysql] 	Attempting to stop MySQL app...
+20:11:35  [mysql] 	Attempting to stop MySQL app...
+20:11:35  [mysql] 	Attempting to stop MySQL app...
+20:11:35  [mysql] 	There may be an error, return code: 41861200 - 
+20:11:35  [mysql] 	Attempting to stop MySQL app...
+20:11:35  [mysql] 	There may be an error, return code: 41861200 - 
+20:11:36  [mysql] 	Attempting to stop MySQL app...
+20:11:36  [mysql] 	There may be an error, return code: 41861200 - 
+20:11:36  [mysql] 	Attempting to stop MySQL app...
+20:11:36  [mysql] 	There may be an error, return code: 41861200 - 
+20:11:36  [mysql] 	Status change detected: stopped
+20:11:36  [mysql] 	Problem detected!
+20:11:36  [mysql] 	Port 3306 in use by "Unable to open process"!
+20:11:36  [mysql] 	MySQL WILL NOT start without the configured ports free!
+20:11:36  [mysql] 	You need to uninstall/disable/reconfigure the blocking application
+20:11:36  [mysql] 	or reconfigure MySQL and the Control Panel to listen on a different port
+20:11:36  [mysql] 	Attempting to start MySQL app...
+20:11:36  [mysql] 	Problem detected!
+20:11:36  [mysql] 	Port 3306 in use by "Unable to open process"!
+20:11:36  [mysql] 	MySQL WILL NOT start without the configured ports free!
+20:11:36  [mysql] 	You need to uninstall/disable/reconfigure the blocking application
+20:11:36  [mysql] 	or reconfigure MySQL and the Control Panel to listen on a different port
+20:11:36  [mysql] 	Attempting to start MySQL app...
+20:11:36  [mysql] 	Problem detected!
+20:11:36  [mysql] 	Port 3306 in use by "Unable to open process"!
+20:11:36  [mysql] 	MySQL WILL NOT start without the configured ports free!
+20:11:36  [mysql] 	You need to uninstall/disable/reconfigure the blocking application
+20:11:36  [mysql] 	or reconfigure MySQL and the Control Panel to listen on a different port
+20:11:36  [mysql] 	Attempting to start MySQL app...
+20:11:36  [mysql] 	Problem detected!
+20:11:36  [mysql] 	Port 3306 in use by "Unable to open process"!
+20:11:36  [mysql] 	MySQL WILL NOT start without the configured ports free!
+20:11:36  [mysql] 	You need to uninstall/disable/reconfigure the blocking application
+20:11:36  [mysql] 	or reconfigure MySQL and the Control Panel to listen on a different port
+20:11:36  [mysql] 	Attempting to start MySQL app...
+20:11:36  [mysql] 	Status change detected: running
+20:11:36  [mysql] 	Attempting to stop MySQL app...
+20:11:36  [mysql] 	Attempting to stop MySQL app...
+20:11:37  [mysql] 	Attempting to stop MySQL app...
+20:11:37  [mysql] 	There may be an error, return code: 41861200 - 
+20:11:37  [mysql] 	Attempting to stop MySQL app...
+20:11:37  [mysql] 	There may be an error, return code: 41861200 - 
+20:11:37  [mysql] 	Status change detected: stopped
+20:11:38  [mysql] 	Problem detected!
+20:11:38  [mysql] 	Port 3306 in use by "Unable to open process"!
+20:11:38  [mysql] 	MySQL WILL NOT start without the configured ports free!
+20:11:38  [mysql] 	You need to uninstall/disable/reconfigure the blocking application
+20:11:38  [mysql] 	or reconfigure MySQL and the Control Panel to listen on a different port
+20:11:38  [mysql] 	Attempting to start MySQL app...
+20:11:38  [mysql] 	Status change detected: running
+20:11:40  [mysql] 	Status change detected: stopped
+20:11:40  [mysql] 	Error: MySQL shutdown unexpectedly.
+20:11:40  [mysql] 	This may be due to a blocked port, missing dependencies, 
+20:11:40  [mysql] 	improper privileges, a crash, or a shutdown by another method.
+20:11:40  [mysql] 	Press the Logs button to view error logs and check
+20:11:40  [mysql] 	the Windows Event Viewer for more clues
+20:11:40  [mysql] 	If you need more help, copy and post this
+20:11:40  [mysql] 	entire log window on the forums
+20:12:04  [mysql] 	Attempting to start MySQL app...
+20:12:04  [mysql] 	Attempting to start MySQL app...
+20:12:04  [mysql] 	Status change detected: running
+20:12:04  [mysql] 	Attempting to stop MySQL app...
+20:12:04  [mysql] 	Attempting to stop MySQL app...
+20:12:04  [mysql] 	There may be an error, return code: 41861200 - 
+20:12:04  [mysql] 	Attempting to stop MySQL app...
+20:12:04  [mysql] 	There may be an error, return code: 41861200 - 
+20:12:04  [mysql] 	Attempting to stop MySQL app...
+20:12:04  [mysql] 	There may be an error, return code: 41861200 - 
+20:12:05  [mysql] 	Status change detected: stopped
+20:12:05  [mysql] 	Attempting to start MySQL app...
+20:12:05  [mysql] 	Attempting to start MySQL app...
+20:12:05  [mysql] 	Status change detected: running
+20:12:07  [mysql] 	Status change detected: stopped
+20:12:07  [mysql] 	Error: MySQL shutdown unexpectedly.
+20:12:07  [mysql] 	This may be due to a blocked port, missing dependencies, 
+20:12:07  [mysql] 	improper privileges, a crash, or a shutdown by another method.
+20:12:07  [mysql] 	Press the Logs button to view error logs and check
+20:12:07  [mysql] 	the Windows Event Viewer for more clues
+20:12:07  [mysql] 	If you need more help, copy and post this
+20:12:07  [mysql] 	entire log window on the forums
+20:15:31  [main] 	Deinitializing Modules
+20:15:31  [main] 	Deinitializing Control Panel
+
